@@ -28,11 +28,30 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Recursive Roots",
-      "url": "https://recursiveroots.lol/",
-      "description": "Personal hub and app showcase for tools, experiments, and web applications.",
-      "image": "https://recursiveroots.lol/assets/RecursiveRoots_fb.png"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://recursiveroots.lol/#website",
+          "name": "Recursive Roots",
+          "url": "https://recursiveroots.lol/",
+          "description": "Personal hub and app showcase for tools, experiments, and web applications built by Velaria Starfire.",
+          "image": "https://recursiveroots.lol/assets/RecursiveRoots_fb.png",
+          "publisher": {
+            "@id": "https://recursiveroots.lol/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://recursiveroots.lol/#person",
+          "name": "Velaria Starfire",
+          "url": "https://recursiveroots.lol/",
+          "sameAs": [
+            "https://github.com/velariastarfire",
+            "https://ko-fi.com/recursiveroots",
+            "https://immensum.app"
+          ]
+        }
+      ]
     }
     </script>
 
@@ -312,7 +331,7 @@
                 <h2>Let's Build Something</h2>
                 <p>Have a website, app, or design project in mind? Send me a note and tell me what you're picturing.</p>
                 <div class="cta-row">
-                    <a href="mailto:[VelariaStarfire@gmail.com]" class="btn btn-glow">Email Me</a>
+                    <a href="mailto:VelariaStarfire@gmail.com" class="btn btn-glow">Email Me</a>
                     <a href="https://ko-fi.com/recursiveroots" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Support Me on Ko-fi</a>
                 </div>
             </div>
